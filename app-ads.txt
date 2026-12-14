@@ -1,0 +1,52 @@
+# app-ads.txt — Airahaan
+# Host at the ROOT: https://airahaan.github.io/app-ads.txt
+# Play Console > Developer profile > Website must be: https://airahaan.github.io
+#
+# ============================ HOW TO FILL THIS IN ============================
+# Replace every pub-XXXXXXXXXXXXXXXX / placeholder ID below with your real IDs.
+# Each network shows you the exact line to paste in its dashboard:
+#
+#   AdMob      : Apps > View all apps > app-ads.txt
+#   AppLovin   : Account > Reporting/Settings > app-ads.txt
+#   Unity Ads  : Monetization > Setup > app-ads.txt
+#
+# Rules:
+#   - No blank publisher IDs. A wrong ID is worse than a missing line.
+#   - DIRECT  = you have a direct contract with that network.
+#   - RESELLER = that network is authorised to resell your inventory.
+#   - The long hex string is the network's TAG-ID. Do NOT invent one.
+#   - Crawlers re-check every few days. Changes are not instant.
+# ============================================================================
+
+
+# ---------- Google AdMob (DIRECT) ----------
+# Replace pub-0000000000000000 with your AdMob publisher ID (Settings > Account).
+google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+
+
+# ---------- AppLovin MAX (mediation) ----------
+# Copy the exact block AppLovin generates for you. It normally includes
+# applovin.com plus a set of RESELLER lines for demand partners it represents.
+applovin.com, YOUR_APPLOVIN_ID, DIRECT, b2f9f4ed0d47e73d
+
+
+# ---------- Unity Ads ----------
+# Unity's dashboard gives you the current line; it periodically changes the
+# organisation ID format, so copy theirs rather than trusting this template.
+unityads.unity3d.com, YOUR_UNITY_ORG_ID, DIRECT, 96cabb5fbdde37a7
+
+
+# ---------- Mintegral (NOT AT LAUNCH) ----------
+# Deferred until ~10k DAU. Uncomment only when you actually add the SDK.
+# mintegral.com, YOUR_MINTEGRAL_ID, RESELLER, 4c9cd7b8b9b3b3b3
+
+
+# ============================================================================
+# VERIFY AFTER PUBLISHING:
+#   1. Open https://airahaan.github.io/app-ads.txt in a browser.
+#      You must see raw text. If GitHub renders HTML, the file is wrong.
+#   2. AdMob > Apps > app-ads.txt should move to "Verified" within a few days.
+#   3. If it says "Not found", the usual cause is a project-page path
+#      (username.github.io/repo/) instead of the user-site root. Crawlers
+#      only read the domain root.
+# ============================================================================
